@@ -1,0 +1,7 @@
+# Instala tus extensiones usando sus propios archivos
+-e ./harvest
+
+-e ./extensions/ckanext-dcat
+-e ./extensions/ckanext-harvest
+-e ./extensions/ckanext-ldap
+-e ./extensions/ckanext-envvars
